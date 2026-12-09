@@ -1,0 +1,6 @@
+{
+  "name": "ReportDesk — Excel to WhatsApp Daily Report",
+  "description": "Upload Excel attendance and daily work sheets, review Present/Absent summaries, and send formatted daily reports directly to WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

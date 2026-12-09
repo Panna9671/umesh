@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-navy-950: #060d1a;
+  --color-navy-900: #0b1526;
+  --color-navy-800: #14263f;
+  --color-navy-700: #1e3454;
+  --color-navy-100: #dce4ef;
+
+  --color-gold-300: #ead9ac;
+  --color-gold-400: #d9bc7f;
+  --color-gold-500: #c9a227;
+  --color-gold-600: #b08d3e;
+  --color-gold-700: #8f6f2c;
+
+  --color-canvas: #f2f3f6;
+  --color-card: #ffffff;
+  --color-ink-900: #17202e;
+  --color-ink-600: #4a5568;
+  --color-ink-400: #8a94a6;
+  --color-line: #e4e6ec;
+
+  --color-ok: #15803d;
+  --color-ok-soft: #e8f5ec;
+  --color-info: #1d5fd6;
+  --color-info-soft: #e9f0fe;
+  --color-warn: #c2410c;
+  --color-warn-soft: #fdefe3;
+
+  --shadow-card: 0 1px 2px rgba(11, 21, 38, 0.05), 0 1px 3px rgba(11, 21, 38, 0.03);
+  --shadow-pop: 0 12px 32px rgba(11, 21, 38, 0.16), 0 2px 6px rgba(11, 21, 38, 0.08);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  background-color: #f2f3f6;
+  color: #17202e;
+  font-family: var(--font-sans);
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.slim-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.slim-scroll::-webkit-scrollbar-thumb {
+  background: #c6cad3;
+  border-radius: 99px;
+}
+
+.slim-scroll-dark::-webkit-scrollbar-thumb {
+  background: #2c4670;
+  border-radius: 99px;
+}
+
+.ios-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.ios-scroll {
+  scrollbar-width: none;
+}
+
+:focus-visible {
+  outline: 2px solid #c9a227;
+  outline-offset: 2px;
+}
+
+/* Official Sign in with Google button style */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  background-color: #ffffff;
+  border: 1px solid #747775;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  height: 38px;
+  letter-spacing: 0.15px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 14px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.18s, border-color 0.18s, box-shadow 0.18s;
+  vertical-align: middle;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gsi-material-button:hover:not(:disabled) {
+  box-shadow: 0 1px 3px rgba(60, 64, 67, 0.25);
+  background-color: #f8f9fa;
+}
+
+.gsi-material-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  min-width: 18px;
+}
